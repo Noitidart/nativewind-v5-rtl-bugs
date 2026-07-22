@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "NativeWind RTL Bugs",
+    "slug": "nativewind-rtl-bugs",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {},
+    "version": "1.0.0"
+  }
+}
